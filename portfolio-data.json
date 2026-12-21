@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-11T12:00:00.000Z",
+  "projects": [
+    {
+      "id": "platepal",
+      "title": "PlatePal",
+      "category": "AI Product",
+      "subtitle": "AI powered food chatbot",
+      "description": "AI food finder that helps people pick dishes and restaurants in plain language, within budget and diet needs (including Jain), allergens, opening hours and delivery time.",
+      "tags": [
+        "Conversational AI",
+        "Consumer product"
+      ],
+      "theme": "green",
+      "live": "https://platepal-lake.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/platepal",
+      "caseStudy": "",
+      "companies": [],
+      "visible": true,
+      "hiddenForCompanies": []
+    },
+    {
+      "id": "echogifts",
+      "title": "EchoGifts",
+      "category": "Customer Experience",
+      "subtitle": "AI-powered gifting platform",
+      "description": "Built an AI-powered gifting platform prototype offering personalised gift discovery and recommendations based on recipient preferences and occasions.",
+      "tags": [
+        "AI Agents",
+        "Customer Experience",
+        "Product Management"
+      ],
+      "theme": "blue",
+      "live": "https://gifting-kappa.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/gifting",
+      "caseStudy": "https://github.com/chaurasiarishika95-dotcom/gifting/blob/main/PRD.md",
+      "companies": [],
+      "visible": true,
+      "hiddenForCompanies": []
+    },
+    {
+      "id": "voicebot-ai-post-sales-travel-assistant",
+      "title": "Voicebot — AI Post-Sales Travel Assistant",
+      "category": "AI Product",
+      "subtitle": "AI voice agent for post-booking travel support, cancellations and human handoffs",
+      "description": "Voice assistant for post-booking travel support: booking details, safe cancellations, refund status and structured handoffs to a person. I wrote the PRD with a safety-first North Star, built a 153-case test set and ran an A/B test of fixes: pass rate 84% → 95%, unneeded handoffs 17 → 1, zero wrong cancellations.",
+      "tags": [
+        "Conversational AI",
+        "Voice UX",
+        "Customer Experience",
+        "Travel Technology",
+        "Workflow Automation",
+        "Human Handoff"
+      ],
+      "theme": "peach",
+      "live": "https://voicebot-delta-livid.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/voicebot",
+      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/voicebot.html",
+      "companies": [
+        "amazon",
+        "delhivery",
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": []
+    },
+    {
+      "id": "network-watch",
+      "title": "Network Watch",
+      "category": "Network & Operations",
+      "subtitle": "AI-powered transportation network control tower",
+      "description": "Decision support for parcel-network disruptions: estimates parcels at risk from weather, traffic, road closures and sort-centre overload, compares all 16 recovery-plan combinations with a min-cost-flow optimiser, and recommends one for a manager to approve. Gemini copilot answers only from the tool's numbers.",
+      "tags": [
+        "Network intelligence",
+        "Capacity planning",
+        "AI copilot",
+        "Optimization"
+      ],
+      "theme": "darkart",
+      "live": "https://network-watch-inky.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/NetworkWatch",
+      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/network-watch.html",
+      "companies": [
+        "amazon",
+        "delhivery",
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": []
+    },
+    {
+      "id": "expansation",
+      "title": "Expansation",
+      "category": "Network & Operations",
+      "subtitle": "Network & assortment planner",
+      "description": "A planning prototype combining capacity constraints, configurable scenarios, and optimization recommendations to support data-driven network and assortment decisions.",
+      "tags": [
+        "Optimization",
+        "Capacity constraints",
+        "Scenario planning",
+        "Operations"
+      ],
+      "theme": "green",
+      "live": "https://expansation.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/Expansation",
+      "caseStudy": "",
+      "companies": [
+        "amazon",
+        "delhivery",
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": []
+    },
+    {
+      "id": "visa-assistant",
+      "title": "AI Visa Assistant",
+      "subtitle": "Conversational AI for Global Mobility",
+      "category": "AI Product",
+      "description": "Internal AI assistant for recurring business-visa questions at Cognizant. I analysed 2,000 support tickets, prototyped it at a GenAI hackathon, then owned user stories, guardrails and 1,500-case testing while Engineering and the AI team built it. Visa process time fell from about 60 minutes to 15 (75% faster), at 86% accuracy.",
+      "tags": [
+        "RAG",
+        "NLP",
+        "Prompt guardrails",
+        "Human-in-the-loop",
+        "UAT"
+      ],
+      "theme": "blue",
+      "live": "",
+      "github": "",
+      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/visa-assistant.html",
+      "companies": [
+        "amazon",
+        "delhivery",
+        "product-ai"
+      ],
+      "visible": true
+    },
+    {
+      "id": "duospark",
+      "title": "DuoSpark",
+      "category": "Customer Experience",
+      "subtitle": "AI date planning for couples",
+      "description": "Plans a weekly date both partners pick by swiping privately, finds real local places with Gemini and Google Search, hosts video-call dates with a Gemini Live voice host, and turns date photos into a narrated memory. Live MVP; built for the Google AI Startup Buildathon India 2026.",
+      "tags": [
+        "Gemini Live",
+        "Google Search grounding",
+        "Consumer product",
+        "Supabase"
+      ],
+      "theme": "lilac",
+      "live": "https://duosparks.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/duospark",
+      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/duospark.html",
+      "companies": [
+        "amazon",
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": []
+    },
+    {
+      "id": "district-analysis",
+      "title": "District by Zomato Analysis",
+      "category": "Product Analysis",
+      "subtitle": "Product & marketplace analysis",
+      "description": "A product-analysis project exploring the District experience, user feedback, feature opportunities, and city-level performance through structured analysis and dashboard thinking.",
+      "tags": [
+        "Product analytics",
+        "Marketplace",
+        "Power BI"
+      ],
+      "theme": "green",
+      "live": "",
+      "github": "",
+      "caseStudy": "",
+      "companies": [],
+      "visible": false,
+      "hiddenForCompanies": []
+    }
+  ],
+  "companies": [
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "title": "Portfolio for Amazon",
+      "desc": "Selected work in network intelligence, operational optimisation, AI workflows, and measurable product execution.",
+      "visible": true
+    },
+    {
+      "id": "delhivery",
+      "name": "Delhivery",
+      "title": "Portfolio for Delhivery",
+      "desc": "Selected work relevant to network intelligence, capacity planning, operational workflows, AI assistants, and feedback-driven product delivery.",
+      "visible": true
+    },
+    {
+      "id": "product-ai",
+      "name": "AI & Product Roles",
+      "title": "AI & Product Portfolio",
+      "desc": "AI product delivery, evaluation workflows, LLM-enabled reporting, and customer-facing product builds.",
+      "visible": true
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "title": "Portfolio for Mastercard",
+      "desc": "Selected work in product analysis, AI-enabled workflows, analytics, and cross-functional delivery.",
+      "visible": true
+    },
+    {
+      "id": "marketing",
+      "name": "Product & Growth Roles",
+      "title": "Product & Growth Portfolio",
+      "desc": "Selected work across product analysis, customer experience, marketplaces, and digital growth.",
+      "visible": true
+    },
+    {
+      "id": "makemytrip",
+      "name": "Makemytrip",
+      "title": "Portfolio for Makemytrip",
+      "desc": "I’m a Business Analyst at Cognizant with a PGDM in Marketing & Operations, working at the intersection of business, technology, and customer experience. My experience includes translating business problems into product requirements, defining user stories and acceptance criteria, prioritizing features, and collaborating with engineering teams through development and UAT.\n\nI’ve also driven an AI-powered Visa Assistant initiative that reduced query turnaround time from approximately one hour to 15 minutes, and built an AI Voice Travel Agent prototype focused on post-booking travel journeys, including booking queries, cancellations, and intelligent human handoffs.\n\nThrough these projects, I bring a combination of product thinking, analytical problem-solving, stakeholder management, and hands-on AI solutioning. I’m interested in building intuitive, data-driven travel experiences that simplify customer journeys and improve operational efficiency at MakeMyTrip",
+      "visible": true
+    }
+  ],
+  "settings": {
+    "heroTitle": "Bridging business, tech & users",
+    "heroDescription": "Business Analyst at Cognizant moving into product management. I take products from a rough business problem to launch: requirements, AI guardrails, testing and post-launch metrics. Open to Associate Product Manager, Product Manager and AI product roles.",
+    "approachTitle": "Clear thinking.\nPractical execution.",
+    "education": "PGDM · Marketing & Operations\nIMT Hyderabad · Top 5% of batch",
+    "about1": "I work with business stakeholders, product teams, engineers, AI teams, and QA to translate operational challenges into requirements and usable solutions. My experience spans AI assistants, workflow automation, reporting, process standardisation, and product delivery.",
+    "about2": "Outside work, I build product prototypes to explore network optimisation, customer experiences, and ways AI can solve real-world problems.",
+    "contactTitle": "Let’s connect.",
+    "contactText": "Open to conversations about AI products, product management, and operational problem-solving.",
+    "email": "chaurasiarishika848@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rishika-chaurasia-81145a152"
+  }
+}
