@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-11T12:00:00.000Z",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
   "projects": [
     {
       "id": "platepal",
@@ -18,7 +18,25 @@
       "caseStudy": "",
       "companies": [],
       "visible": true,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "roomMeta": {
+        "room": "Kitchen & dining nook",
+        "floor": "Ground floor",
+        "floorKey": "ground",
+        "short": "A practical food discovery space shaped by real preferences.",
+        "number": "07",
+        "scene": "kitchen",
+        "hotspot": {
+          "left": "55.0%",
+          "top": "64.7%",
+          "width": "22.2%",
+          "height": "27.4%"
+        }
+      },
+      "portfolioCategories": [
+        "Consumer"
+      ],
+      "includeInHouse": true
     },
     {
       "id": "echogifts",
@@ -34,10 +52,28 @@
       "theme": "blue",
       "live": "https://gifting-kappa.vercel.app/",
       "github": "https://github.com/chaurasiarishika95-dotcom/gifting",
-      "caseStudy": "https://github.com/chaurasiarishika95-dotcom/gifting/blob/main/PRD.md",
+      "caseStudy": "",
       "companies": [],
       "visible": true,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "roomMeta": {
+        "room": "Gifting atelier",
+        "floor": "Ground floor",
+        "floorKey": "ground",
+        "short": "A small studio for personalised gifting journeys.",
+        "number": "05",
+        "scene": "gifts",
+        "hotspot": {
+          "left": "29.8%",
+          "top": "64.7%",
+          "width": "26.8%",
+          "height": "27.4%"
+        }
+      },
+      "portfolioCategories": [
+        "Consumer"
+      ],
+      "includeInHouse": true
     },
     {
       "id": "voicebot-ai-post-sales-travel-assistant",
@@ -56,21 +92,124 @@
       "theme": "peach",
       "live": "https://voicebot-delta-livid.vercel.app/",
       "github": "https://github.com/chaurasiarishika95-dotcom/voicebot",
-      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/voicebot.html",
+      "caseStudy": "",
       "companies": [
         "amazon",
         "delhivery",
         "product-ai"
       ],
       "visible": true,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "roomMeta": {
+        "room": "Travel support desk",
+        "floor": "Middle floor",
+        "floorKey": "middle",
+        "short": "A customer support desk built around safe, useful handoffs.",
+        "number": "03",
+        "scene": "voice",
+        "hotspot": {
+          "left": "4.2%",
+          "top": "39.1%",
+          "width": "44.3%",
+          "height": "23.8%"
+        }
+      },
+      "portfolioCategories": [
+        "Travel"
+      ],
+      "includeInHouse": true
+    },
+    {
+      "id": "loan-fraud-check",
+      "title": "Loan Fraud-Check Workflow",
+      "category": "AI Automation",
+      "subtitle": "n8n automation for loan risk checks",
+      "description": "Turns how a risk analyst checks loan applications by hand into scored rules (a reused device or phone, one ID under different names, a loan over 10× income). Scores each application High, Medium or Low and routes exceptions for review; tested on 190 applications.",
+      "tags": [
+        "n8n",
+        "Workflow automation",
+        "Fintech",
+        "Risk rules"
+      ],
+      "theme": "blue",
+      "live": "",
+      "github": "",
+      "caseStudy": "",
+      "companies": [
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": [],
+      "portfolioCategories": [
+        "Fintech",
+        "Work AI"
+      ],
+      "includeInHouse": true,
+      "demo": "https://docs.google.com/document/d/1wYos4OLrFMxLKlfSO5X8DBHlO8P3J6SnxlIed3t5OU4/edit?tab=t.0",
+      "roomMeta": {
+        "room": "Risk desk",
+        "floor": "Ground floor",
+        "floorKey": "ground",
+        "short": "Manual loan checks turned into scored rules.",
+        "number": "09",
+        "scene": "network",
+        "hotspot": {
+          "left": "77.4%",
+          "top": "64.7%",
+          "width": "17.2%",
+          "height": "27.4%"
+        },
+        "label": "Loan Fraud-Check"
+      }
+    },
+    {
+      "id": "airport-delay-agent",
+      "title": "Airport Delay Agent",
+      "category": "AI Product",
+      "subtitle": "Multi-agent travel assistant over MCP",
+      "description": "When a flight is delayed, an orchestrator and 5 specialist agents on 15 MCP tools use live flight data (AviationStack) to plan a lounge, food at the gate or a later cab, and book only after the traveller approves. Covered by 65 automated tests.",
+      "tags": [
+        "Multi-agent",
+        "MCP",
+        "Human-in-the-loop",
+        "Travel"
+      ],
+      "theme": "peach",
+      "live": "https://airportagent.vercel.app/",
+      "github": "https://github.com/chaurasiarishika95-dotcom/airportagent",
+      "caseStudy": "",
+      "companies": [
+        "amazon",
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": [],
+      "portfolioCategories": [
+        "Travel"
+      ],
+      "includeInHouse": true,
+      "demo": "https://www.loom.com/share/93494f81e9b24a1c95e48b6a492ae8c7",
+      "roomMeta": {
+        "room": "Passport & visa office · travel desk",
+        "floor": "Upper floor",
+        "floorKey": "upper",
+        "short": "Delays, lounges and approvals before anything is booked.",
+        "number": "08",
+        "scene": "default",
+        "hotspot": {
+          "left": "27.8%",
+          "top": "12.5%",
+          "width": "20.5%",
+          "height": "27.7%"
+        }
+      }
     },
     {
       "id": "network-watch",
       "title": "Network Watch",
       "category": "Network & Operations",
       "subtitle": "AI-powered transportation network control tower",
-      "description": "Decision support for parcel-network disruptions: estimates parcels at risk from weather, traffic, road closures and sort-centre overload, compares all 16 recovery-plan combinations with a min-cost-flow optimiser, and recommends one for a manager to approve. Gemini copilot answers only from the tool's numbers.",
+      "description": "Decision support for parcel-network disruptions: estimates parcels at risk from weather, traffic, road closures and sort-centre overload, compares all 16 recovery-plan combinations with a min-cost-flow optimiser, and recommends one for a manager to approve. Gemini copilot answers only from the tool's numbers. Includes a step-by-step guide on how it works.",
       "tags": [
         "Network intelligence",
         "Capacity planning",
@@ -80,21 +219,39 @@
       "theme": "darkart",
       "live": "https://network-watch-inky.vercel.app/",
       "github": "https://github.com/chaurasiarishika95-dotcom/NetworkWatch",
-      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/network-watch.html",
+      "caseStudy": "",
       "companies": [
         "amazon",
         "delhivery",
         "product-ai"
       ],
       "visible": true,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "roomMeta": {
+        "room": "Network control tower",
+        "floor": "Upper floor",
+        "floorKey": "upper",
+        "short": "A control room for disruption signals and recovery plans.",
+        "number": "02",
+        "scene": "network",
+        "hotspot": {
+          "left": "48.2%",
+          "top": "12.5%",
+          "width": "45.4%",
+          "height": "27.7%"
+        }
+      },
+      "portfolioCategories": [
+        "Logistics"
+      ],
+      "includeInHouse": true
     },
     {
       "id": "expansation",
       "title": "Expansation",
       "category": "Network & Operations",
       "subtitle": "Network & assortment planner",
-      "description": "A planning prototype combining capacity constraints, configurable scenarios, and optimization recommendations to support data-driven network and assortment decisions.",
+      "description": "Forecasts demand (trend, time of day, events), then compares a Small MFC, a UFC and a phased plan on budget, capacity, delivery time, storage and assortment. Explains why one option wins, flags honestly when no option meets every requirement, and shows the budget needed. Includes a step-by-step guide on how it works.",
       "tags": [
         "Optimization",
         "Capacity constraints",
@@ -111,14 +268,32 @@
         "product-ai"
       ],
       "visible": true,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "roomMeta": {
+        "room": "Operations warehouse",
+        "floor": "Middle floor",
+        "floorKey": "middle",
+        "short": "A planning space for capacity, constraints and scenarios.",
+        "number": "04",
+        "scene": "warehouse",
+        "hotspot": {
+          "left": "48.3%",
+          "top": "39.1%",
+          "width": "46.4%",
+          "height": "23.8%"
+        }
+      },
+      "portfolioCategories": [
+        "Logistics"
+      ],
+      "includeInHouse": true
     },
     {
       "id": "visa-assistant",
       "title": "AI Visa Assistant",
       "subtitle": "Conversational AI for Global Mobility",
       "category": "AI Product",
-      "description": "Internal AI assistant for recurring business-visa questions at Cognizant. I analysed 2,000 support tickets, prototyped it at a GenAI hackathon, then owned user stories, guardrails and 1,500-case testing while Engineering and the AI team built it. Visa process time fell from about 60 minutes to 15 (75% faster), at 86% accuracy.",
+      "description": "Internal AI assistant for recurring business-visa questions at Cognizant. I analysed 2,000 support tickets, prototyped it at a GenAI hackathon, then owned user stories, guardrails and 1,500-case testing while Engineering and the AI team built it. Visa query response time fell from about 60 minutes to 15, at 86% accuracy.",
       "tags": [
         "RAG",
         "NLP",
@@ -129,20 +304,38 @@
       "theme": "blue",
       "live": "",
       "github": "",
-      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/visa-assistant.html",
+      "caseStudy": "/case/visa-assistant.html",
       "companies": [
         "amazon",
         "delhivery",
         "product-ai"
       ],
-      "visible": true
+      "visible": true,
+      "roomMeta": {
+        "room": "Passport & visa office",
+        "floor": "Upper floor",
+        "floorKey": "upper",
+        "short": "A quiet office for complex mobility workflows.",
+        "number": "01",
+        "scene": "visa",
+        "hotspot": {
+          "left": "7.2%",
+          "top": "12.5%",
+          "width": "20.6%",
+          "height": "27.7%"
+        }
+      },
+      "portfolioCategories": [
+        "Work AI"
+      ],
+      "includeInHouse": true
     },
     {
       "id": "duospark",
       "title": "DuoSpark",
       "category": "Customer Experience",
       "subtitle": "AI date planning for couples",
-      "description": "Plans a weekly date both partners pick by swiping privately, finds real local places with Gemini and Google Search, hosts video-call dates with a Gemini Live voice host, and turns date photos into a narrated memory. Live MVP; built for the Google AI Startup Buildathon India 2026.",
+      "description": "Plans a weekly date both partners pick by swiping privately, finds real local places with Gemini and Google Search, hosts video-call dates with a Gemini Live voice host, and turns date photos into a narrated memory. Secure Supabase sign-in and protected AI routes; packaged as an Android app (Trusted Web Activity) for Google Play. Built for the Google AI Startup Buildathon India 2026.",
       "tags": [
         "Gemini Live",
         "Google Search grounding",
@@ -152,13 +345,31 @@
       "theme": "lilac",
       "live": "https://duosparks.vercel.app/",
       "github": "https://github.com/chaurasiarishika95-dotcom/duospark",
-      "caseStudy": "https://portfolio-rishika-82.vercel.app/case/duospark.html",
+      "caseStudy": "",
       "companies": [
         "amazon",
         "product-ai"
       ],
       "visible": true,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "roomMeta": {
+        "room": "Shared living room",
+        "floor": "Ground floor",
+        "floorKey": "ground",
+        "short": "A cosy space for shared plans and couple experiences.",
+        "number": "06",
+        "scene": "living",
+        "hotspot": {
+          "left": "3.5%",
+          "top": "64.7%",
+          "width": "27.2%",
+          "height": "27.4%"
+        }
+      },
+      "portfolioCategories": [
+        "Consumer"
+      ],
+      "includeInHouse": true
     },
     {
       "id": "district-analysis",
@@ -177,7 +388,46 @@
       "caseStudy": "",
       "companies": [],
       "visible": false,
-      "hiddenForCompanies": []
+      "hiddenForCompanies": [],
+      "portfolioCategories": [],
+      "roomMeta": null,
+      "includeInHouse": false
+    },
+    {
+      "id": "genai-reporting",
+      "title": "GenAI Reporting Assistant",
+      "category": "AI Product",
+      "subtitle": "LLM text-to-SQL assistant for reporting",
+      "description": "LLM-based text-to-SQL assistant at Cognizant that answers plain-language questions from the live database, replacing about 40 minutes of manual Excel reporting. I coordinated delivery between the dev team, AI team and business and tested output accuracy (GPT-first, with Claude as fallback).",
+      "tags": [
+        "Text-to-SQL",
+        "LLM",
+        "Model fallback",
+        "Role-based access"
+      ],
+      "theme": "blue",
+      "live": "",
+      "github": "",
+      "caseStudy": "/case/genai-reporting.html",
+      "companies": [
+        "amazon",
+        "delhivery",
+        "product-ai"
+      ],
+      "visible": true,
+      "hiddenForCompanies": [],
+      "portfolioCategories": [
+        "Work AI"
+      ],
+      "includeInHouse": false,
+      "roomMeta": {
+        "room": "Reporting desk",
+        "floor": "Upper floor",
+        "floorKey": "upper",
+        "short": "Plain-language questions answered from live data.",
+        "number": "10",
+        "scene": "default"
+      }
     }
   ],
   "companies": [
@@ -235,5 +485,178 @@
     "contactText": "Open to conversations about AI products, product management, and operational problem-solving.",
     "email": "chaurasiarishika848@gmail.com",
     "linkedin": "https://www.linkedin.com/in/rishika-chaurasia-81145a152"
-  }
+  },
+  "updates": [
+    {
+      "id": "voicebot-evaluation-sample",
+      "date": "2026-12-12",
+      "type": "Fix",
+      "status": "Tested",
+      "projectId": "voicebot-ai-post-sales-travel-assistant",
+      "title": "Voice agent regression pass improved from 84% to 95%",
+      "body": "A 153-case evaluation set helped identify brittle conversation paths. After targeted fixes, the pass rate moved from 84% to 95%, while unnecessary handoffs dropped from 17 to 1. Replace this sample with the exact release note and test date before publishing as a historical update.",
+      "tags": [
+        "Voice UX",
+        "Evaluation",
+        "Human handoff"
+      ],
+      "link": "/case/voicebot.html",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "voicebot-ticket-handoff-sample",
+      "date": "2026-11-28",
+      "type": "Feature",
+      "status": "Prototype",
+      "projectId": "voicebot-ai-post-sales-travel-assistant",
+      "title": "Structured human handoff for post-booking support",
+      "body": "The handoff flow is designed to turn a conversation into a support ticket with the traveller's intent, booking context, checks already completed and the reason for escalation. The goal is to let a human agent continue without making the customer repeat the whole story.",
+      "tags": [
+        "Ticketing",
+        "Support operations",
+        "Human in the loop"
+      ],
+      "link": "https://voicebot-delta-livid.vercel.app/",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "network-watch-recovery-sample",
+      "date": "2026-11-14",
+      "type": "Experiment",
+      "status": "Prototype",
+      "projectId": "network-watch",
+      "title": "Compared 16 recovery-plan combinations",
+      "body": "Network Watch evaluates alternative recovery actions with a min-cost-flow optimiser, then explains the recommended option for a planner to review. The current scenario uses sample network volumes and costs; it is a decision-support prototype, not a live transport control system.",
+      "tags": [
+        "Optimisation",
+        "Network intelligence",
+        "Planner workflow"
+      ],
+      "link": "https://network-watch-inky.vercel.app/",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "duospark-mvp-sample",
+      "date": "2026-10-29",
+      "type": "Launch",
+      "status": "Live MVP",
+      "projectId": "duospark",
+      "title": "DuoSpark MVP brings date planning and shared experiences together",
+      "body": "A couple experience prototype covering private date discovery, shared matches, local place suggestions and video-call dates with an AI voice host. Update this entry with the launch date, user feedback and the next iteration once ready.",
+      "tags": [
+        "Consumer product",
+        "Gemini Live",
+        "Product build"
+      ],
+      "link": "https://duosparks.vercel.app/",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "visa-assistant-rag-sample",
+      "date": "2026-10-07",
+      "type": "Feature",
+      "status": "UAT / internal",
+      "projectId": "visa-assistant",
+      "title": "Visa Assistant moves from recurring FAQs to guided RAG workflows",
+      "body": "The assistant concept uses retrieval over approved mobility information, structured prompts, guardrails and escalation paths. The reported process turnaround moved from around 60 minutes to 15 minutes. Keep this update anonymised and aligned with what is approved for public sharing.",
+      "tags": [
+        "RAG",
+        "NLP",
+        "Enterprise AI",
+        "UAT"
+      ],
+      "link": "/case/visa-assistant.html",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "expansation-scenario-sample",
+      "date": "2026-09-21",
+      "type": "Feature",
+      "status": "Prototype",
+      "projectId": "expansation",
+      "title": "Configurable capacity scenarios for network planning",
+      "body": "The planning prototype brings capacity constraints, configurable scenarios and optimisation recommendations into one workflow so a planner can compare possible network and assortment decisions.",
+      "tags": [
+        "Capacity planning",
+        "Scenario design",
+        "Operations"
+      ],
+      "link": "https://expansation.vercel.app/",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "echogifts-personalisation-sample",
+      "date": "2026-09-09",
+      "type": "Design",
+      "status": "Prototype",
+      "projectId": "echogifts",
+      "title": "Personalised gifting flow shaped around the recipient",
+      "body": "An early product iteration explores how occasion, recipient preferences and context can make gift discovery more relevant than a generic product catalogue. Replace this sample with the actual build notes and interface changes.",
+      "tags": [
+        "Personalisation",
+        "AI gifting",
+        "Customer experience"
+      ],
+      "link": "https://gifting-kappa.vercel.app/",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "platepal-discovery-sample",
+      "date": "2026-08-18",
+      "type": "Experiment",
+      "status": "Prototype",
+      "projectId": "platepal",
+      "title": "Natural-language food discovery with practical constraints",
+      "body": "PlatePal explores food and restaurant discovery using plain language while considering budget, dietary preferences, allergens, opening hours and delivery time.",
+      "tags": [
+        "Conversational AI",
+        "Food discovery",
+        "Consumer UX"
+      ],
+      "link": "https://platepal-lake.vercel.app/",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "house-portfolio-redesign-sample",
+      "date": "2026-08-03",
+      "type": "Design",
+      "status": "In progress",
+      "projectId": "",
+      "title": "Portfolio rebuilt around an architectural project house",
+      "body": "A new portfolio direction turns selected work into rooms inside a furnished cutaway house. Desktop visitors explore the complete house; category filters reveal familiar project cards, while mobile prioritises category-wise cards.",
+      "tags": [
+        "Portfolio",
+        "Interaction design",
+        "Responsive design"
+      ],
+      "link": "",
+      "published": true,
+      "isSample": true
+    },
+    {
+      "id": "brd-copilot-idea-sample",
+      "date": "2026-07-22",
+      "type": "Idea",
+      "status": "Exploring",
+      "projectId": "",
+      "title": "Idea log: a BRD copilot for turning discovery into structured requirements",
+      "body": "An early concept for converting meeting notes and stakeholder conversations into problem statements, requirements, acceptance criteria and traceable open questions. This is an idea entry, not a shipped product.",
+      "tags": [
+        "Productivity",
+        "Business analysis",
+        "AI agent"
+      ],
+      "link": "",
+      "published": true,
+      "isSample": true
+    }
+  ]
 }
