@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/case/genai-reporting.html", "destination": "/genai-reporting.html" },
+    { "source": "/case/visa-assistant.html", "destination": "/visa-assistant.html" },
+    { "source": "/case/:page", "destination": "/cases/:page" }
+  ]
+}
